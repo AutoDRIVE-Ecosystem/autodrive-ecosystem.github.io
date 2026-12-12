@@ -308,7 +308,7 @@ The following teams successfully finished the final time-attack race. Here are t
 | 01      | 🥇 VAUL                                       | 103.84 s        | 0               | 103.84 s           | 10.35 s       | [:material-youtube: YouTube](https://youtu.be/9cGryPiPNTw?feature=shared) |
 | 02      | 🥈 Baby Driver                                | 136.63 s        | 0               | 136.63 s           | 13.58 s       | [:material-youtube: YouTube](https://youtu.be/U40fX7-eqzc?feature=shared) |
 | 03      | 🥉 TURTLEBOT                                  | 145.99 s        | 0               | 145.99 s           | 14.42 s       | [:material-youtube: YouTube](https://youtu.be/jo_Nhqn-IPI?feature=shared) |
-| 04      | 👏 Asturian Kingdom Team                      | 150.76 s        | 1               | 160.76 s           | 14.91s        | [:material-youtube: YouTube](https://youtu.be/hDVwhqrr_x8?feature=shared) |
+| 04      | 👏 Asturian Kingdom Team                      | 150.76 s        | 1               | 160.76 s           | 14.91 s       | [:material-youtube: YouTube](https://youtu.be/hDVwhqrr_x8?feature=shared) |
 | 05      | 👏 Pharst Laps                                | 151.37 s        | 3               | 181.37 s           | 14.79 s       | [:material-youtube: YouTube](https://youtu.be/lDuHt5YY2rk?feature=shared) |
 | 06      | 👏 bracaai                                    | 167.15 s        | 2               | 187.15 s           | 16.34 s       | [:material-youtube: YouTube](https://youtu.be/cAbo8uAQe6k?feature=shared) |
 | 07      | 👏 Byte Benders                               | 195.76 s        | 2               | 215.76 s           | 18.99 s       | [:material-youtube: YouTube](https://youtu.be/1cwtYUkzGmc?feature=shared) |
