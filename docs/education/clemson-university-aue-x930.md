@@ -109,11 +109,11 @@ For this course, students will develop their autonomous racing algorithms using 
 
     `practice`&nbsp; [:simple-linux: Linux](https://github.com/AutoDRIVE-Ecosystem/Clemson-University-AuE-X930-Tech-Stack/releases/download/2026-fall/autodrive_simulator_practice_linux.zip) | [:material-microsoft: Windows](https://github.com/AutoDRIVE-Ecosystem/Clemson-University-AuE-X930-Tech-Stack/releases/download/2026-fall/autodrive_simulator_practice_windows.zip) | [:simple-apple: macOS](https://github.com/AutoDRIVE-Ecosystem/Clemson-University-AuE-X930-Tech-Stack/releases/download/2026-fall/autodrive_simulator_practice_macos.zip)
 
-    <!-- `compete`&nbsp;&nbsp;&nbsp; [:simple-linux: Linux](https://github.com/AutoDRIVE-Ecosystem/Clemson-University-AuE-X930-Tech-Stack/releases/download/2026-fall/autodrive_simulator_compete_windows.zip) | [:material-microsoft: Windows](https://github.com/AutoDRIVE-Ecosystem/Clemson-University-AuE-X930-Tech-Stack/releases/download/2026-fall/autodrive_simulator_compete_windows.zip) | [:simple-apple: macOS](https://github.com/AutoDRIVE-Ecosystem/Clemson-University-AuE-X930-Tech-Stack/releases/download/2026-fall/autodrive_simulator_compete_windows.zip) -->
+    `compete`&nbsp;&nbsp;&nbsp; [:simple-linux: Linux](https://github.com/AutoDRIVE-Ecosystem/Clemson-University-AuE-X930-Tech-Stack/releases/download/2026-fall/autodrive_simulator_compete_linux.zip) | [:material-microsoft: Windows](https://github.com/AutoDRIVE-Ecosystem/Clemson-University-AuE-X930-Tech-Stack/releases/download/2026-fall/autodrive_simulator_compete_windows.zip) | [:simple-apple: macOS](https://github.com/AutoDRIVE-Ecosystem/Clemson-University-AuE-X930-Tech-Stack/releases/download/2026-fall/autodrive_simulator_compete_macos.zip)
 
     :material-docker: **Docker Containers:**
 
-    [`explore`](https://hub.docker.com/layers/autodriveecosystem/autodrive_neoracer_sim/2026-fall-explore/images/sha256-276bb8aeb3fda6c3d8ba2c0128063fb1445c26f94cda71c9cc044b840277ff3e) | [`practice`](https://hub.docker.com/layers/autodriveecosystem/autodrive_neoracer_sim/2026-fall-practice/images/sha256-17aa89d43f4ab15489d846475c85d4244a7f465c4b73bcd5cce085572bf1f2a0)<!-- | [`compete`]()  -->
+    [`explore`](https://hub.docker.com/layers/autodriveecosystem/autodrive_neoracer_sim/2026-fall-explore/images/sha256-276bb8aeb3fda6c3d8ba2c0128063fb1445c26f94cda71c9cc044b840277ff3e) | [`practice`](https://hub.docker.com/layers/autodriveecosystem/autodrive_neoracer_sim/2026-fall-practice/images/sha256-17aa89d43f4ab15489d846475c85d4244a7f465c4b73bcd5cce085572bf1f2a0)| [`compete`](https://hub.docker.com/layers/autodriveecosystem/autodrive_neoracer_sim/2026-fall-compete/images/sha256-8ccc6d8c50c0640b8afdaa12fb86a08edea85723f63f08b2a17cdc528c0358ce) 
 
     :material-file-document: **Documentation:**
     
@@ -129,7 +129,7 @@ For this course, students will develop their autonomous racing algorithms using 
 
     `practice`&nbsp; [:simple-ros: ROS 2](https://github.com/AutoDRIVE-Ecosystem/Clemson-University-AuE-X930-Tech-Stack/releases/download/2026-fall/autodrive_devkit.zip)
 
-    <!-- `compete`&nbsp;&nbsp;&nbsp; [:simple-ros: ROS 2](https://github.com/AutoDRIVE-Ecosystem/Clemson-University-AuE-X930-Tech-Stack/releases/download/2026-fall/autodrive_devkit.zip) -->
+    `compete`&nbsp;&nbsp;&nbsp; [:simple-ros: ROS 2](https://github.com/AutoDRIVE-Ecosystem/Clemson-University-AuE-X930-Tech-Stack/releases/download/2026-fall/autodrive_devkit.zip)
 
     :material-docker: **Docker Containers:**
 
