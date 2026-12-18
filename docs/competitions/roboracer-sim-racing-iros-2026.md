@@ -357,10 +357,10 @@ The following teams successfully finished the final time-attack race. Here are t
 
 ## Summary
 
-<p align="justify">
+<!--<p align="justify">
 A summary video will be posted here after the competition.
-</p>
+</p> -->
 
-<!-- <div style="display: flex; justify-content: center;">
-<iframe style="aspect-ratio: 16/9; width: 100% !important;" src="https://www.youtube.com/embed/xCp1KB-JGZ4?si=3gYI4MUgyh0sgjPL" title="RoboRacer Sim Racing League @ IROS 2026" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-</div> -->
+<div style="display: flex; justify-content: center;">
+<iframe style="aspect-ratio: 16/9; width: 100% !important;" src="https://www.youtube.com/embed/-XfvJyoSP84?si=_kTkct1v0x3sGE12" title="RoboRacer Sim Racing League @ IROS 2026" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
