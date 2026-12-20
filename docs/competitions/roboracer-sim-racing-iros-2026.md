@@ -286,38 +286,38 @@ The following teams have qualified for the final time-attack race. Here are the 
 
 | RANK    | TEAM NAME                                         | RACE TIME       | COLLISION COUNT | ADJUSTED RACE TIME | BEST LAP TIME | VIDEO                                                      |
 |:--------|:--------------------------------------------------|:----------------|:----------------|:-------------------|:--------------|:-----------------------------------------------------------|
-| 01      | 👏 NTU DeepSpeed                                  | 49.83 s         | 0               | 49.83 s            | 4.94 s        | [:material-youtube: YouTube]() |
-| 02      | 👏 IDEA_LAB                                       | 60.99 s         | 0               | 60.99 s            | 6.07 s        | [:material-youtube: YouTube]() |
-| 03      | 👏 Penguin                                        | 64.61 s         | 0               | 64.61 s            | 6.45 s        | [:material-youtube: YouTube]() |
-| 04      | 👏 Barq Racing                                    | 65.67 s         | 0               | 65.67 s            | 6.49 s        | [:material-youtube: YouTube]() |
-| 05      | 👏 E-Rally                                        | 67.33 s         | 0               | 67.33 s            | 6.67 s        | [:material-youtube: YouTube]() |
-| 06      | 👏 Team Proboticists                              | 70.72 s         | 0               | 70.72 s            | 6.97 s        | [:material-youtube: YouTube]() |
-| 07      | 👏 Δ 2RQ                                          | 72.72 s         | 0               | 72.72 s            | 7.13 s        | [:material-youtube: YouTube]() |
-| 08      | 👏 bracavisionai                                  | 75.76 s         | 0               | 75.76 s            | 7.45 s        | [:material-youtube: YouTube]() |
-| 09      | 👏 FirstName LastName                             | 81.76 s         | 0               | 81.76 s            | 8.12 s        | [:material-youtube: YouTube]() |
-| 10      | 👏 Bhuna Khichuri Racers                          | 83.14 s         | 0               | 83.14 s            | 8.28 s        | [:material-youtube: YouTube]() |
-| 11      | 👏 CEM Navigators                                 | 74.28 s         | 1               | 84.28 s            | 7.32 s        | [:material-youtube: YouTube]() |
-| 12      | 👏 Assiut Motorsport                              | 84.65 s         | 0               | 84.65 s            | 8.56 s        | [:material-youtube: YouTube]() |
-| 13      | 👏 Go-Go-Taro                                     | 85.81 s         | 0               | 85.81 s            | 8.49 s        | [:material-youtube: YouTube]() |
-| 14      | 👏 Autonomous Ground Vehicle                      | 77.82 s         | 1               | 87.82 s            | 7.53 s        | [:material-youtube: YouTube]() |
-| 15      | 👏 MonacoF1                                       | 88.79 s         | 0               | 88.79 s            | 8.86 s        | [:material-youtube: YouTube]() |
-| 16      | 👏 Team Abhiyaan                                  | 92.56 s         | 0               | 92.56 s            | 9.10 s        | [:material-youtube: YouTube]() |
-| 17      | 👏 APEX                                           | 77.68 s         | 2               | 97.68 s            | 7.15 s        | [:material-youtube: YouTube]() |
-| 18      | 👏 Penn RoboRacer                                 | 99.99 s         | 0               | 99.99 s            | 9.98 s        | [:material-youtube: YouTube]() |
-| 19      | 👏 Cedric Hollande                                | 70.35 s         | 3               | 100.35 s           | 6.80 s        | [:material-youtube: YouTube]() |
-| 20      | 👏 Light Year                                     | 105.02 s        | 0               | 105.02 s           | 10.41 s       | [:material-youtube: YouTube]() |
-| 21      | 👏 Sagol                                          | 101.41 s        | 1               | 111.41 s           | 9.24 s        | [:material-youtube: YouTube]() |
-| 22      | 👏 UNISAFE                                        | 103.85 s        | 1               | 113.85 s           | 9.03 s        | [:material-youtube: YouTube]() |
-| 23      | 👏 YallaAE                                        | 116.43 s        | 0               | 116.43 s           | 11.52 s       | [:material-youtube: YouTube]() |
-| 24      | 👏 rulim                                          | 117.05 s        | 0               | 117.05 s           | 11.70 s       | [:material-youtube: YouTube]() |
-| 25      | 👏 FEBAuto                                        | 82.26 s         | 4               | 122.26 s           | 7.91 s        | [:material-youtube: YouTube]() |
-| 26      | 👏 Innomer                                        | 124.42 s        | 0               | 124.42 s           | 12.13 s       | [:material-youtube: YouTube]() |
-| 27      | 👏 SpaceRacer                                     | 150.30 s        | 0               | 150.30 s           | 14.78 s       | [:material-youtube: YouTube]() |
-| 28      | 👏 Siga Siga Racing Team                          | 181.55 s        | 0               | 181.55 s           | 17.84 s       | [:material-youtube: YouTube]() |
-| 29      | 👏 We ain't slippin                               | 192.02 s        | 0               | 192.02 s           | 19.01 s       | [:material-youtube: YouTube]() |
-| 30      | 👏 armoured_alpha                                 | 205.28 s        | 0               | 205.28 s           | 20.45 s       | [:material-youtube: YouTube]() |
-| 31      | 👏 ASUF1Tenth                                     | 257.88 s        | 0               | 257.88 s           | 25.69 s       | [:material-youtube: YouTube]() |
-| 32      | 👏 F1A                                            | 317.90 s        | 0               | 317.90 s           | 31.78 s       | [:material-youtube: YouTube]() |
+| 01      | 👏 NTU DeepSpeed                                  | 49.83 s         | 0               | 49.83 s            | 4.94 s        | [:material-youtube: YouTube](https://youtu.be/6b5bHLbqUAE) |
+| 02      | 👏 IDEA_LAB                                       | 60.99 s         | 0               | 60.99 s            | 6.07 s        | [:material-youtube: YouTube](https://youtu.be/WK5xj1RDr20) |
+| 03      | 👏 Penguin                                        | 64.61 s         | 0               | 64.61 s            | 6.45 s        | [:material-youtube: YouTube](https://youtu.be/4mr_8VjdXIo) |
+| 04      | 👏 Barq Racing                                    | 65.67 s         | 0               | 65.67 s            | 6.49 s        | [:material-youtube: YouTube](https://youtu.be/VXGDJ83rABE) |
+| 05      | 👏 E-Rally                                        | 67.33 s         | 0               | 67.33 s            | 6.67 s        | [:material-youtube: YouTube](https://youtu.be/U5KW4IXUmXQ) |
+| 06      | 👏 Team Proboticists                              | 70.72 s         | 0               | 70.72 s            | 6.97 s        | [:material-youtube: YouTube](https://youtu.be/-n7DCkgtirI) |
+| 07      | 👏 Δ 2RQ                                          | 72.72 s         | 0               | 72.72 s            | 7.13 s        | [:material-youtube: YouTube](https://youtu.be/vywwS5f1miM) |
+| 08      | 👏 bracavisionai                                  | 75.76 s         | 0               | 75.76 s            | 7.45 s        | [:material-youtube: YouTube](https://youtu.be/0VjGICS_iXU) |
+| 09      | 👏 FirstName LastName                             | 81.76 s         | 0               | 81.76 s            | 8.12 s        | [:material-youtube: YouTube](https://youtu.be/MoZQZGa72W4) |
+| 10      | 👏 Bhuna Khichuri Racers                          | 83.14 s         | 0               | 83.14 s            | 8.28 s        | [:material-youtube: YouTube](https://youtu.be/WM0gLjVay88) |
+| 11      | 👏 CEM Navigators                                 | 74.28 s         | 1               | 84.28 s            | 7.32 s        | [:material-youtube: YouTube](https://youtu.be/xCh1lnijlKU) |
+| 12      | 👏 Assiut Motorsport                              | 84.65 s         | 0               | 84.65 s            | 8.56 s        | [:material-youtube: YouTube](https://youtu.be/N1jWpVxhGCw) |
+| 13      | 👏 Go-Go-Taro                                     | 85.81 s         | 0               | 85.81 s            | 8.49 s        | [:material-youtube: YouTube](https://youtu.be/R8SO2a5UQAI) |
+| 14      | 👏 Autonomous Ground Vehicle                      | 77.82 s         | 1               | 87.82 s            | 7.53 s        | [:material-youtube: YouTube](https://youtu.be/5SDfZSe5TeQ) |
+| 15      | 👏 MonacoF1                                       | 88.79 s         | 0               | 88.79 s            | 8.86 s        | [:material-youtube: YouTube](https://youtu.be/-PS2zfk9gSg) |
+| 16      | 👏 Team Abhiyaan                                  | 92.56 s         | 0               | 92.56 s            | 9.10 s        | [:material-youtube: YouTube](https://youtu.be/rHwTpfnXqKM) |
+| 17      | 👏 APEX                                           | 77.68 s         | 2               | 97.68 s            | 7.15 s        | [:material-youtube: YouTube](https://youtu.be/4JTGNXce3B8) |
+| 18      | 👏 Penn RoboRacer                                 | 99.99 s         | 0               | 99.99 s            | 9.98 s        | [:material-youtube: YouTube](https://youtu.be/_MWT70sz4yI) |
+| 19      | 👏 Cedric Hollande                                | 70.35 s         | 3               | 100.35 s           | 6.80 s        | [:material-youtube: YouTube](https://youtu.be/zHlSoMopQDs) |
+| 20      | 👏 Light Year                                     | 105.02 s        | 0               | 105.02 s           | 10.41 s       | [:material-youtube: YouTube](https://youtu.be/Fj-lAUdmkb0) |
+| 21      | 👏 Sagol                                          | 101.41 s        | 1               | 111.41 s           | 9.24 s        | [:material-youtube: YouTube](https://youtu.be/PmnYJv7aj-U) |
+| 22      | 👏 UNISAFE                                        | 103.85 s        | 1               | 113.85 s           | 9.03 s        | [:material-youtube: YouTube](https://youtu.be/OKz0wwIJLuk) |
+| 23      | 👏 YallaAE                                        | 116.43 s        | 0               | 116.43 s           | 11.52 s       | [:material-youtube: YouTube](https://youtu.be/jS3z2M8HY5g) |
+| 24      | 👏 rulim                                          | 117.05 s        | 0               | 117.05 s           | 11.70 s       | [:material-youtube: YouTube](https://youtu.be/0d8zzm7k93s) |
+| 25      | 👏 FEBAuto                                        | 82.26 s         | 4               | 122.26 s           | 7.91 s        | [:material-youtube: YouTube](https://youtu.be/NDaRrZxr5w0) |
+| 26      | 👏 Innomer                                        | 124.42 s        | 0               | 124.42 s           | 12.13 s       | [:material-youtube: YouTube](https://youtu.be/VN0t_I_IcLY) |
+| 27      | 👏 SpaceRacer                                     | 150.30 s        | 0               | 150.30 s           | 14.78 s       | [:material-youtube: YouTube](https://youtu.be/Z4gfGT0fHGc) |
+| 28      | 👏 Siga Siga Racing Team                          | 181.55 s        | 0               | 181.55 s           | 17.84 s       | [:material-youtube: YouTube](https://youtu.be/biNpgaX0ZOo) |
+| 29      | 👏 We ain't slippin                               | 192.02 s        | 0               | 192.02 s           | 19.01 s       | [:material-youtube: YouTube](https://youtu.be/bF0MaPKz2ac) |
+| 30      | 👏 armoured_alpha                                 | 205.28 s        | 0               | 205.28 s           | 20.45 s       | [:material-youtube: YouTube](https://youtu.be/aBkiL2ufMQw) |
+| 31      | 👏 ASUF1Tenth                                     | 257.88 s        | 0               | 257.88 s           | 25.69 s       | [:material-youtube: YouTube](https://youtu.be/aHBT8LVIAHU) |
+| 32      | 👏 F1A                                            | 317.90 s        | 0               | 317.90 s           | 31.78 s       | [:material-youtube: YouTube](https://youtu.be/18iBLA-QVgk) |
 
 **Phase 2: Competition**
 
@@ -331,29 +331,29 @@ The following teams successfully finished the final time-attack race. Here are t
 
 | RANK    | TEAM NAME                       | RACE TIME       | COLLISION COUNT | ADJUSTED RACE TIME | BEST LAP TIME | VIDEO                                                      |
 |:--------|:--------------------------------|:----------------|:----------------|:-------------------|:--------------|:-----------------------------------------------------------|
-| 01      | 🥇 Siga Siga Racing Team       | 71.82 s         | 0               | 71.82 s            | 7.16 s        | [:material-youtube: YouTube]() |
-| 02      | 🥈 NTU DeepSpeed               | 72.26 s         | 0               | 72.26 s            | 7.19 s        | [:material-youtube: YouTube]() |
-| 03      | 🥉 rulim                       | 73.97 s         | 0               | 73.97 s            | 7.33 s        | [:material-youtube: YouTube]() |
-| 04      | 👏 UNISAFE                     | 81.39 s         | 0               | 81.39 s            | 7.96 s        | [:material-youtube: YouTube]() |
-| 05      | 👏 Barq Racing                 | 83.18 s         | 0               | 83.18 s            | 8.30 s        | [:material-youtube: YouTube]() |
-| 06      | 👏 IDEA_LAB                    | 85.23 s         | 0               | 85.23 s            | 8.50 s        | [:material-youtube: YouTube]() |
-| 07      | 👏 Team Abhiyaan               | 87.39 s         | 0               | 87.39 s            | 9.72 s        | [:material-youtube: YouTube]() |
-| 08      | 👏 MonacoF1                    | 95.14 s         | 0               | 95.14 s            | 9.49 s        | [:material-youtube: YouTube]() |
-| 09      | 👏 Penguin                     | 95.83 s         | 0               | 95.83 s            | 9.55 s        | [:material-youtube: YouTube]() |
-| 10      | 👏 bracavisionai               | 97.46 s         | 0               | 97.46 s            | 9.51 s        | [:material-youtube: YouTube]() |
-| 11      | 👏 CEM Navigators              | 102.84 s        | 0               | 102.84 s           | 10.16 s       | [:material-youtube: YouTube]() |
-| 12      | 👏 Team Proboticists           | 106.85 s        | 0               | 106.85 s           | 10.65 s       | [:material-youtube: YouTube]() |
-| 13      | 👏 E-Rally                     | 97.25 s         | 1               | 107.25 s           | 9.61 s        | [:material-youtube: YouTube]() |
-| 14      | 👏 Penn RoboRacer              | 107.77 s        | 0               | 107.77 s           | 10.73 s       | [:material-youtube: YouTube]() |
-| 15      | 👏 Assiut Motorsport           | 103.19 s        | 1               | 113.19 s           | 10.07 s       | [:material-youtube: YouTube]() |
-| 16      | 👏 FEBAuto                     | 121.16 s        | 0               | 121.16 s           | 12.01 s       | [:material-youtube: YouTube]() |
-| 17      | 👏 APEX                        | 111.53 s        | 1               | 121.53 s           | 10.59 s       | [:material-youtube: YouTube]() |
-| 18      | 👏 Innomer                     | 132.47 s        | 0               | 132.47 s           | 13.17 s       | [:material-youtube: YouTube]() |
-| 19      | 👏 Go-Go-Taro                  | 134.74 s        | 0               | 134.74 s           | 13.12 s       | [:material-youtube: YouTube]() |
-| 20      | 👏 Bhuna Khichuri Racers       | 136.92 s        | 0               | 136.92 s           | 13.67 s       | [:material-youtube: YouTube]() |
-| 21      | 👏 Δ 2RQ                       | 148.02 s        | 0               | 148.02 s           | 14.59 s       | [:material-youtube: YouTube]() |
-| 22      | 👏 We ain't slippin            | 140.77 s        | 3               | 170.77 s           | 13.40 s       | [:material-youtube: YouTube]() |
-| 23      | 👏 ASUF1Tenth                  | 169.63 s        | 1               | 179.63 s           | 16.81 s       | [:material-youtube: YouTube]() |
+| 01      | 🥇 Siga Siga Racing Team       | 71.82 s         | 0               | 71.82 s            | 7.16 s        | [:material-youtube: YouTube](https://youtu.be/c5bTv4Co2Fw) |
+| 02      | 🥈 NTU DeepSpeed               | 72.26 s         | 0               | 72.26 s            | 7.19 s        | [:material-youtube: YouTube](https://youtu.be/K-urCg49llM) |
+| 03      | 🥉 rulim                       | 73.97 s         | 0               | 73.97 s            | 7.33 s        | [:material-youtube: YouTube](https://youtu.be/k-1vhhQPTEE) |
+| 04      | 👏 UNISAFE                     | 81.39 s         | 0               | 81.39 s            | 7.96 s        | [:material-youtube: YouTube](https://youtu.be/4oMz1iUZk9M) |
+| 05      | 👏 Barq Racing                 | 83.18 s         | 0               | 83.18 s            | 8.30 s        | [:material-youtube: YouTube](https://youtu.be/ADctAPOv2S4) |
+| 06      | 👏 IDEA_LAB                    | 85.23 s         | 0               | 85.23 s            | 8.50 s        | [:material-youtube: YouTube](https://youtu.be/GuCs3-cd6N0) |
+| 07      | 👏 Team Abhiyaan               | 87.39 s         | 0               | 87.39 s            | 9.72 s        | [:material-youtube: YouTube](https://youtu.be/FraBDOSOh8E) |
+| 08      | 👏 MonacoF1                    | 95.14 s         | 0               | 95.14 s            | 9.49 s        | [:material-youtube: YouTube](https://youtu.be/rjbfFuLQU6s) |
+| 09      | 👏 Penguin                     | 95.83 s         | 0               | 95.83 s            | 9.55 s        | [:material-youtube: YouTube](https://youtu.be/9gvbh8nVaTo) |
+| 10      | 👏 bracavisionai               | 97.46 s         | 0               | 97.46 s            | 9.51 s        | [:material-youtube: YouTube](https://youtu.be/SM1zvwlNI-g) |
+| 11      | 👏 CEM Navigators              | 102.84 s        | 0               | 102.84 s           | 10.16 s       | [:material-youtube: YouTube](https://youtu.be/3ASFR_TG36c) |
+| 12      | 👏 Team Proboticists           | 106.85 s        | 0               | 106.85 s           | 10.65 s       | [:material-youtube: YouTube](https://youtu.be/7C2Ki1FCLJQ) |
+| 13      | 👏 E-Rally                     | 97.25 s         | 1               | 107.25 s           | 9.61 s        | [:material-youtube: YouTube](https://youtu.be/L14OyylN4LQ) |
+| 14      | 👏 Penn RoboRacer              | 107.77 s        | 0               | 107.77 s           | 10.73 s       | [:material-youtube: YouTube](https://youtu.be/Lam23LOLc3A) |
+| 15      | 👏 Assiut Motorsport           | 103.19 s        | 1               | 113.19 s           | 10.07 s       | [:material-youtube: YouTube](https://youtu.be/STZmzL0Kolc) |
+| 16      | 👏 FEBAuto                     | 121.16 s        | 0               | 121.16 s           | 12.01 s       | [:material-youtube: YouTube](https://youtu.be/W50-92x3eCM) |
+| 17      | 👏 APEX                        | 111.53 s        | 1               | 121.53 s           | 10.59 s       | [:material-youtube: YouTube](https://youtu.be/Fm4IZgsiUVQ) |
+| 18      | 👏 Innomer                     | 132.47 s        | 0               | 132.47 s           | 13.17 s       | [:material-youtube: YouTube](https://youtu.be/BIlArTY_ino) |
+| 19      | 👏 Go-Go-Taro                  | 134.74 s        | 0               | 134.74 s           | 13.12 s       | [:material-youtube: YouTube](https://youtu.be/qvzYkXsSF9M) |
+| 20      | 👏 Bhuna Khichuri Racers       | 136.92 s        | 0               | 136.92 s           | 13.67 s       | [:material-youtube: YouTube](https://youtu.be/zKlut8ZVDSQ) |
+| 21      | 👏 Δ 2RQ                       | 148.02 s        | 0               | 148.02 s           | 14.59 s       | [:material-youtube: YouTube](https://youtu.be/_87T5QgHF88) |
+| 22      | 👏 We ain't slippin            | 140.77 s        | 3               | 170.77 s           | 13.40 s       | [:material-youtube: YouTube](https://youtu.be/9aFrV1_10dI) |
+| 23      | 👏 ASUF1Tenth                  | 169.63 s        | 1               | 179.63 s           | 16.81 s       | [:material-youtube: YouTube](https://youtu.be/KRFx15BwbTI) |
 
 ## Summary
 
